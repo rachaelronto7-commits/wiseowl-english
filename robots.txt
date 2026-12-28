@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rachaelronto7-commits.github.io/wiseowl-english/sitemap.xml
