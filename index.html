@@ -278,7 +278,11 @@ a:hover{color:var(--blue)}
 .section h2{font-size:clamp(26px, 3.4vw, 38px)}
 
 /* ── 학원 소개 ── */
-.about-text{margin-top:30px; display:grid; gap:14px; font-size:17.5px; line-height:1.85; color:var(--ink-soft); max-width:52em}
+.about-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:48px; align-items:center; margin-top:32px}
+.about-text{display:grid; gap:14px; font-size:17.5px; line-height:1.85; color:var(--ink-soft); max-width:52em}
+.about-photo{margin:0}
+.about-photo img{display:block; width:100%; height:auto; aspect-ratio:1200 / 630; object-fit:cover; border-radius:20px; border:1px solid var(--blue-line); box-shadow:0 16px 40px rgba(20,80,143,.14)}
+.about-photo figcaption{margin-top:10px; font-size:13.5px; color:var(--muted); line-height:1.5; text-align:right}
 .facts-strip{list-style:none; display:grid; grid-template-columns:repeat(3, 1fr); gap:0; margin-top:40px; border-top:2px solid var(--ink); border-bottom:1px solid var(--rule)}
 .facts-strip li{padding:20px 24px 20px 0}
 .facts-strip li + li{padding-left:24px; border-left:1px solid var(--rule)}
@@ -370,6 +374,8 @@ a:hover{color:var(--blue)}
   .header-tel{margin-left:auto}
   .hero{padding:56px 0 52px}
   .hero-grid{grid-template-columns:1fr; gap:36px}
+  .about-grid{grid-template-columns:1fr; gap:28px}
+  .about-photo figcaption{text-align:left}
   .section{padding:68px 0}
   .facts-strip{grid-template-columns:1fr}
   .facts-strip li{padding:16px 0}
@@ -394,6 +400,8 @@ a:hover{color:var(--blue)}
   .hero h1 br{display:none}
   #director h2 br{display:none}
   .hero-lead{font-size:16.5px}
+  .about-text{font-size:16.5px; line-height:1.8}
+  .about-photo img{border-radius:16px}
   .hero-card{padding:22px 20px 18px}
   .fact{grid-template-columns:66px 1fr; gap:10px}
   .fact-tel{font-size:22px}
@@ -497,9 +505,15 @@ a:hover{color:var(--blue)}
     <div class="wrap">
       <p class="eyebrow">ABOUT · 학원 소개</p>
       <h2 id="about-title">초등 원서 리딩부터 고등 내신·수능까지,<br>단계에 맞게 지도합니다</h2>
-      <div class="about-text">
-        <p>와이즈아울영어학원은 일산 마두동·백마마을, 백마프라자 302호에 있는 영어학원입니다. 초등부·중등부·고등부 학생들을 각자 단계에 맞게 지도합니다.</p>
-        <p>초등부는 원서 읽기를 바탕으로 리딩과 라이팅을 집중적으로 다지고, 중등부는 문법 개념을 정리하며 독해 스킬과 내신을 준비합니다. 고등부는 내신을 철저히 관리하고 대입 수능 대비를 함께합니다. 모든 수업은 소수정예 수업과 밀착 1:1 코칭으로 진행합니다.</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>와이즈아울영어학원은 일산 마두동·백마마을, 백마프라자 302호에 있는 영어학원입니다. 초등부·중등부·고등부 학생들을 각자 단계에 맞게 지도합니다.</p>
+          <p>초등부는 원서 읽기를 바탕으로 리딩과 라이팅을 집중적으로 다지고, 중등부는 문법 개념을 정리하며 독해 스킬과 내신을 준비합니다. 고등부는 내신을 철저히 관리하고 대입 수능 대비를 함께합니다. 모든 수업은 소수정예 수업과 밀착 1:1 코칭으로 진행합니다.</p>
+        </div>
+        <figure class="about-photo">
+          <img src="og-image.jpg" width="1200" height="630" alt="와이즈아울영어학원 일산 마두동·백마마을 내부 전경" loading="eager" decoding="async">
+          <figcaption>와이즈아울영어학원 내부 전경</figcaption>
+        </figure>
       </div>
       <ul class="facts-strip">
         <li>
