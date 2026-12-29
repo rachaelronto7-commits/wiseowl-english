@@ -357,6 +357,10 @@ a:hover{color:var(--blue)}
 .visit-meta dt{color:var(--blue-deep); font-weight:700; font-size:14px; padding-top:2px}
 .visit-meta dd{color:var(--ink-soft)}
 .visit-actions{display:flex; flex-wrap:wrap; gap:10px}
+.visit-gallery{display:grid; grid-template-columns:1.4fr 1fr; gap:22px 24px; margin-top:36px; align-items:start}
+.visit-photo{margin:0}
+.visit-photo img{display:block; width:100%; height:auto; border-radius:18px; border:1px solid var(--blue-line); background:var(--blue-softer); box-shadow:0 12px 32px rgba(20,80,143,.10)}
+.visit-photo figcaption{margin-top:10px; font-size:14.5px; color:var(--muted); line-height:1.55; text-align:center}
 
 /* ── 푸터 ── */
 .site-footer{background:var(--blue-tint); border-top:1px solid var(--blue-line); padding:34px 0 40px; color:var(--muted); font-size:14.5px}
@@ -388,6 +392,7 @@ a:hover{color:var(--blue)}
   .winter-facts li:nth-child(n+3){border-top:1px solid var(--blue-line)}
   .director-grid{grid-template-columns:1fr; gap:28px}
   .contact-grid{grid-template-columns:1fr; gap:32px}
+  .visit-gallery{grid-template-columns:1fr; gap:22px}
 }
 @media (max-width: 600px){
   body{font-size:16px}
@@ -425,6 +430,8 @@ a:hover{color:var(--blue)}
   .cl-label{padding-top:0}
   .cl-tel{font-size:26px}
   .visit-card{padding:24px 20px}
+  .visit-photo img{border-radius:14px}
+  .visit-photo figcaption{font-size:13.5px}
 }
 
 /* ── 인쇄용 ── */
@@ -729,6 +736,17 @@ a:hover{color:var(--blue)}
             <a class="btn btn-ghost" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EB%8F%99%EA%B5%AC%20%EA%B0%95%EC%86%A1%EB%A1%9C%20180%20%EB%B0%B1%EB%A7%88%ED%94%84%EB%9D%BC%EC%9E%90" target="_blank" rel="noopener">네이버 지도에서 보기</a>
           </div>
         </div>
+      </div>
+
+      <div class="visit-gallery" aria-label="학원 외관과 입구 사진">
+        <figure class="visit-photo">
+          <img src="exterior.jpg" width="1193" height="621" alt="와이즈아울영어학원이 위치한 백마프라자 건물 외부 간판 — 와이즈아울잉글리시 031-903-8557" loading="lazy" decoding="async">
+          <figcaption>백마프라자 건물 외관 간판 (031-903-8557)</figcaption>
+        </figure>
+        <figure class="visit-photo">
+          <img src="entrance.jpg" width="832" height="621" alt="백마프라자 3층 302호 와이즈아울영어학원 복도와 유리 출입문 입구" loading="lazy" decoding="async">
+          <figcaption>3층 302호 복도 · 출입문</figcaption>
+        </figure>
       </div>
     </div>
   </section>
